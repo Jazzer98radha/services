@@ -74,6 +74,9 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
 .fit{background:var(--mist)}
 .fit .plans{margin-top:36px;padding-top:26px;border-top:1px solid #b9d8c8;grid-template-columns:repeat(2,minmax(0,1fr))}.fit .plans h3{margin:0}
 
+.pairs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.jobs .ex,.steps .ex{margin-top:10px;padding:11px 14px;background:var(--mist);border-radius:6px;color:var(--ink);font-size:16px}
+.made{text-align:center;padding:0 16px 28px;font-size:15px;color:var(--soft)}
 .make{border-top:1px solid var(--line)}
 .me{border-top:1px solid var(--line)}
 .me .in{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
@@ -97,7 +100,7 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
  .pitch,.eg{padding-inline:max(5vw,16px)}
 }
 @media(max-width:540px){
- .jobs,.steps,.me .in{grid-template-columns:minmax(0,1fr)}
+ .jobs,.pairs,.steps,.me .in{grid-template-columns:minmax(0,1fr)}
  .me .face{width:96px;height:96px;font-size:34px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -113,9 +116,10 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
  h1{font-size:34px}h2{font-size:27px}h3{font-size:16.5px}
  .band{padding:40px 48px}
  .jobs{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 28px}
+ .jobs.pairs{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px;margin-top:18px}.jobs .ex,.steps .ex{font-size:12.5px;padding:7px 10px;margin-top:6px}.jobs.pairs>div{padding-top:9px}.jobs.pairs strong{margin-top:5px}.made{font-size:12px;padding-bottom:14px}
  .intro{font-size:15px}.steps.three,.fit .jobs{grid-template-columns:repeat(3,minmax(0,1fr))}.fit .plans,.qa{grid-template-columns:repeat(2,minmax(0,1fr))}
  #who,.make,.cost+.band{break-before:page}.make{border:0}#who,#jobs,.ask,.cost,.steps,.me,.contact{break-inside:avoid}
- .cost~.band,.cost,.contact{padding-block:32px}
+ .cost~.band,.cost,.contact{padding-block:25px}#who,#jobs,.make{padding-block:28px}.fit .plans{display:none}.extra{margin-top:18px;padding-top:12px}
  .plans{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.sum{font-size:40px}
  .steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
  .me .in{grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:28px}.me .in>:last-child{grid-column:auto}
@@ -174,26 +178,26 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
 
 <section class="band" id="jobs"><div class="in">
  <h2>Pick one admin job to start with</h2>
- <div class="jobs">
-  <div><h3>Meeting notes</h3><p>Talk for a minute after a visit. Get tidy notes, a to-do list and reminders.</p><strong>$500 set-up</strong></div>
-  <div><h3>Inbox summary</h3><p>See what came in and what needs an answer, with replies drafted for you to check.</p><strong>$500 set-up</strong></div>
-  <div><h3>Quotes and contracts</h3><p>Your own template, filled in from a few details and ready for you to approve.</p><strong>$500 set-up</strong></div>
-  <div><h3>Invoice check</h3><p>Compare your invoices with what customers agreed to pay, and list what doesn't match.</p><strong>$500 set-up</strong></div>
-  <div><h3>Customer check-ins</h3><p>I call your customers myself, then tell you what to fix and who wants more from you.</p><strong>Quoted after our chat</strong></div>
-  <div><h3>Staff training</h3><p>I show your team how to use AI for their own jobs, with a guide to keep.</p><strong>Quoted after our chat</strong></div>
+ <div class="jobs pairs">
+  <div><h3>Meeting notes</h3><p>Talk for a minute after a visit. Get tidy notes, a to-do list and reminders.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A landscaper finishes a site visit and talks into their phone for a minute. They get back the measurements, what the customer asked for and a reminder to order the pavers.</p></div>
+  <div><h3>Inbox summary</h3><p>See what came in and what needs an answer, with replies drafted for you to check.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A property manager starts the day with a short list: two urgent repairs and one question about rent, each with a reply drafted. The newsletters can wait.</p></div>
+  <div><h3>Quotes and contracts</h3><p>Your own template, filled in from a few details and ready for you to approve.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A painter says "three bedrooms, two coats, $2,400". The quote comes back on their own template, ready to check and send from the van.</p></div>
+  <div><h3>Invoice check</h3><p>Compare your invoices with what customers agreed to pay, and list what doesn't match.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A cleaner put a customer's price up in June, but the invoices still show the old price. The check points it out, so they can fix it.</p></div>
+  <div><h3>Customer check-ins</h3><p>I call your customers myself, then tell you what to fix and who wants more from you.</p><strong>Quoted after our chat</strong><p class="ex"><b>For example:</b> I call 15 regulars of a lawn-mowing business. The owner gets one page: who's happy, who's annoyed, and who wants their hedges done too.</p></div>
+  <div><h3>Staff training</h3><p>I show your team how to use AI for their own jobs, with a guide to keep.</p><strong>Quoted after our chat</strong><p class="ex"><b>For example:</b> Everyone in a small office brings one job they do each week. They leave knowing how to get a first draft of it from AI, and what to check.</p></div>
  </div>
 </div></section>
 
 <section class="band make" id="make"><div class="in">
  <h2>Documents, design and video</h2>
  <p class="intro">I can also make the things your customers see. Send me your rough notes, photos or phone clips, and I'll turn them into something finished.</p>
- <div class="jobs">
-  <div><h3>Brochures and price lists</h3><p>A tidy PDF to print or email, made from your own words and photos.</p></div>
-  <div><h3>Forms people can fill in</h3><p>Order forms, checklists and sign-up sheets your customers can complete on screen.</p></div>
-  <div><h3>Flyers and social posts</h3><p>Matching designs for a sale, an event or a new service.</p></div>
-  <div><h3>Photo tidy-ups</h3><p>Photos of your work or products, cropped, brightened and cleaned up.</p></div>
-  <div><h3>Logos and graphics</h3><p>Simple logos, icons and signs that stay sharp at any size.</p></div>
-  <div><h3>Short videos</h3><p>Your phone clips cut into a short video with titles and captions.</p></div>
+ <div class="jobs pairs">
+  <div><h3>Brochures and price lists</h3><p>A tidy PDF to print or email, made from your own words and photos.</p><p class="ex"><b>For example:</b> A builder sends me a list of services and ten job photos. They get a two-page PDF to leave with people after a visit.</p></div>
+  <div><h3>Forms people can fill in</h3><p>Order forms, checklists and sign-up sheets your customers can complete on screen.</p><p class="ex"><b>For example:</b> A dog groomer's paper sign-up sheet becomes a form that owners fill in on screen and email back before the first visit.</p></div>
+  <div><h3>Flyers and social posts</h3><p>Matching designs for a sale, an event or a new service.</p><p class="ex"><b>For example:</b> A café is starting Friday dinners. They get a flyer for the window, and matching pictures for Facebook and Instagram.</p></div>
+  <div><h3>Photo tidy-ups</h3><p>Photos of your work or products, cropped, brightened and cleaned up.</p><p class="ex"><b>For example:</b> A joiner took kitchen photos on a dark day. I straighten and brighten them, and crop out the tools on the floor.</p></div>
+  <div><h3>Logos and graphics</h3><p>Simple logos, icons and signs that stay sharp at any size.</p><p class="ex"><b>For example:</b> A plumber only has a blurry logo from an old business card. I redraw it so it's sharp on a van, a shirt or a website.</p></div>
+  <div><h3>Short videos</h3><p>Your phone clips cut into a short video with titles and captions.</p><p class="ex"><b>For example:</b> A tiler has six phone clips of a bathroom job. They get a 30-second video that shows it from start to finish, with captions.</p></div>
  </div>
  <p class="extra"><b>What it costs:</b> each piece is different, so I'll give you a fixed price before I start.</p>
 </div></section>
@@ -211,11 +215,12 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
 
 <section class="band"><div class="in">
  <h2>What happens after you get in touch</h2>
+ <p class="intro">Here's how it could go for a builder whose quotes always go out late.</p>
  <ol class="steps">
-  <li><b>First</b><h3>We talk</h3><p>30 minutes, free. If I can't help, I'll say so.</p></li>
-  <li><b>Before you pay</b><h3>You see the plan</h3><p>The job, the price and what information the AI can see.</p></li>
-  <li><b>During the week</b><h3>I build and test it</h3><p>We try it on real examples and fix what's off.</p></li>
-  <li><b>At the end</b><h3>You take over</h3><p>I show you how it works. It's set up in your accounts.</p></li>
+  <li><b>First</b><h3>We talk</h3><p>30 minutes, free. If I can't help, I'll say so.</p><p class="ex">The builder tells me quotes eat up every Sunday night.</p></li>
+  <li><b>Before you pay</b><h3>You see the plan</h3><p>The job, the price and what information the AI can see.</p><p class="ex">$500 to draft quotes from a voice message. The AI sees the template, the price list and five old quotes.</p></li>
+  <li><b>During the week</b><h3>I build and test it</h3><p>We try it on real examples and fix what's off.</p><p class="ex">We redo three old quotes and compare them with the originals.</p></li>
+  <li><b>At the end</b><h3>You take over</h3><p>I show you how it works. It's set up in your accounts.</p><p class="ex">The builder talks after each visit, checks the draft and sends it that day.</p></li>
  </ol>
 </div></section>
 
@@ -241,6 +246,7 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
 </div></section>
 </main>
 
+<p class="made">All the examples on this page are made up to show how it works.</p>
 <footer class="band contact" id="contact"><div class="in">
  <h2>Tell me the job you'd like gone</h2>
  <p>One line is enough. We'll find a time for your free chat.</p>
