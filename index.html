@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0b0b10;--soft:#4a4f55;--green:#00a862;--deep:#007d49;--mist:#eafaf2;--line:#d5ddd9}
+:root{--ink:#0b0b10;--soft:#4a4f55;--blue:#1f5a8c;--deep:#123a5e;--mist:#eef4f9;--line:#d5dce3}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Inter,"Segoe UI",sans-serif;overflow-x:clip;color-scheme:light}
@@ -30,21 +30,21 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .top nav{display:flex;align-items:center;gap:26px}
 .top nav a{text-decoration:none;padding:9px 0}
 .top nav a:hover{text-decoration:underline}
-.btn,.top nav .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:8px}
+.btn,.top nav .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:8px}
 .top nav .btn{padding:9px 16px}
-.btn:hover{background:#2b2e35}
+.btn:hover{background:var(--deep)}
 
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .pitch{padding:clamp(32px,4vw,60px) clamp(24px,4vw,64px) clamp(32px,4vw,60px) max(5vw,16px,calc((100vw - 1180px)/2))}
 .pitch>p{margin-top:18px;font-size:18px;color:var(--soft);max-width:33em}
 .who{display:flex;align-items:center;gap:14px;margin-top:24px}
-.face{flex:none;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--mist);color:#00613a;font:500 21px "Space Grotesk","Segoe UI",sans-serif;overflow:hidden}
+.face{flex:none;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--mist);color:var(--blue);font:500 21px "Space Grotesk","Segoe UI",sans-serif;overflow:hidden}
 .face img{width:100%;height:100%;object-fit:cover}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:26px}
-.eg{background:var(--green);padding:clamp(28px,3.4vw,52px) max(5vw,16px,calc((100vw - 1180px)/2)) clamp(28px,3.4vw,52px) clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
+.eg{background:var(--blue);color:#fff;padding:clamp(28px,3.4vw,52px) max(5vw,16px,calc((100vw - 1180px)/2)) clamp(28px,3.4vw,52px) clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
 .cap{font-weight:600;margin-bottom:8px}
-.say{background:var(--ink);color:#fff;border-radius:20px 20px 20px 4px;padding:18px 22px;margin-bottom:22px}
-.paper{background:#fff;padding:18px 24px;border-radius:4px;box-shadow:8px 8px 0 var(--deep)}
+.say{background:var(--deep);color:#fff;border-radius:20px 20px 20px 4px;padding:18px 22px;margin-bottom:22px}
+.paper{background:#fff;color:var(--ink);padding:18px 24px;border-radius:4px;box-shadow:8px 8px 0 var(--deep)}
 .paper h3{padding-bottom:11px;border-bottom:2px solid var(--ink)}
 .paper dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
 .paper dl div:last-child{border:0;padding-bottom:0}
@@ -62,21 +62,23 @@ dt{font-weight:600}
 .sum span{font-size:20px}
 .plans h3{margin-top:8px}
 ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
-.extra{margin-top:28px;padding-top:18px;border-top:1px solid #b9d8c8}
+.extra{margin-top:28px;padding-top:18px;border-top:1px solid #c3d3e1}
 
 .steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:30px}
 .steps li{margin:0}
-.steps b{display:block;color:#00734a;margin-bottom:5px}
+.steps b{display:block;color:var(--blue);margin-bottom:5px}
 .steps p{margin-top:6px;color:var(--soft)}
 
 .intro{margin-top:14px;font-size:18px;max-width:42em;color:var(--soft)}
 .three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .fit{background:var(--mist)}
-.fit .plans{margin-top:36px;padding-top:26px;border-top:1px solid #b9d8c8;grid-template-columns:repeat(2,minmax(0,1fr))}.fit .plans h3{margin:0}
+.fit .plans{margin-top:36px;padding-top:26px;border-top:1px solid #c3d3e1;grid-template-columns:repeat(2,minmax(0,1fr))}.fit .plans h3{margin:0}
 
 .pairs{grid-template-columns:repeat(2,minmax(0,1fr))}
 .jobs .ex,.steps .ex{margin-top:10px;padding:11px 14px;background:var(--mist);border-radius:6px;color:var(--ink);font-size:16px}
 .made{text-align:center;padding:0 16px 28px;font-size:15px;color:var(--soft)}
+.sample{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,4fr);gap:clamp(24px,3vw,44px);align-items:center;margin-top:44px;padding:clamp(20px,3vw,40px);background:var(--mist)}
+.sample p{margin-top:10px}.sample img{display:block;width:100%;height:auto;box-shadow:0 6px 22px #0b0b1033}
 .make{border-top:1px solid var(--line)}
 .me{border-top:1px solid var(--line)}
 .me .in{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
@@ -86,7 +88,8 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
 .qa p{margin-top:6px;color:var(--soft)}
 .ask{border-top:1px solid var(--line)}
 
-.contact{background:var(--green)}
+.contact{background:var(--blue);color:#fff}
+.contact a:focus-visible{outline-color:#fff}
 .contact p{margin-top:12px}
 .reach{font-size:clamp(20px,2.2vw,26px);font-weight:600;overflow-wrap:anywhere}
 
@@ -96,6 +99,7 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
  .me .in{grid-template-columns:auto minmax(0,1fr)}.me .in>:last-child{grid-column:1/-1}
 }
 @media(max-width:760px){
+ .sample{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.sample>div{grid-column:1/-1}
  .hero,.plans,.qa,.fit .jobs,.fit .plans,.three{grid-template-columns:minmax(0,1fr)}
  .pitch,.eg{padding-inline:max(5vw,16px)}
 }
@@ -119,7 +123,7 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
  .jobs.pairs{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px;margin-top:18px}.jobs .ex,.steps .ex{font-size:12.5px;padding:7px 10px;margin-top:6px}.jobs.pairs>div{padding-top:9px}.jobs.pairs strong{margin-top:5px}.made{font-size:12px;padding-bottom:14px}
  .intro{font-size:15px}.steps.three,.fit .jobs{grid-template-columns:repeat(3,minmax(0,1fr))}.fit .plans,.qa{grid-template-columns:repeat(2,minmax(0,1fr))}
  #who,.make,.cost+.band{break-before:page}.make{border:0}#who,#jobs,.ask,.cost,.steps,.me,.contact{break-inside:avoid}
- .cost~.band,.cost,.contact{padding-block:25px}#who,#jobs,.make{padding-block:28px}.fit .plans{display:none}.extra{margin-top:18px;padding-top:12px}
+ .cost~.band,.cost,.contact{padding-block:25px}#who,#jobs,.make{padding-block:28px}.fit .plans,.sample,.reach br{display:none}.reach a{margin-right:28px}.extra{margin-top:18px;padding-top:12px}
  .plans{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.sum{font-size:40px}
  .steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
  .me .in{grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:28px}.me .in>:last-child{grid-column:auto}
@@ -199,6 +203,11 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
   <div><h3>Logos and graphics</h3><p>Simple logos, icons and signs that stay sharp at any size.</p><p class="ex"><b>For example:</b> A plumber only has a blurry logo from an old business card. I redraw it so it's sharp on a van, a shirt or a website.</p></div>
   <div><h3>Short videos</h3><p>Your phone clips cut into a short video with titles and captions.</p><p class="ex"><b>For example:</b> A tiler has six phone clips of a bathroom job. They get a 30-second video that shows it from start to finish, with captions.</p></div>
  </div>
+ <div class="sample">
+  <div><h3>A sample: Friday dinners at a café</h3><p>One idea, made to work in two places: a flyer for the window and a square picture for Facebook and Instagram.</p><p class="soft">I made this for a pretend café to show the kind of thing you'd get.</p><p><a href="cafe-flyer.png">See the flyer full size</a></p></div>
+  <img src="cafe-flyer.png" width="1240" height="1754" loading="lazy" alt="Window flyer for a made-up café called Marmalade Moon. Friday dinners, three courses for $45, with an orange slice as the moon above the café.">
+  <img src="cafe-post.png" width="1080" height="1080" loading="lazy" alt="Matching square social post for the same café's Friday dinners.">
+ </div>
  <p class="extra"><b>What it costs:</b> each piece is different, so I'll give you a fixed price before I start.</p>
 </div></section>
 
@@ -257,8 +266,8 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
 <script>
 {
  // FILL THESE IN between the quote marks. Leave one blank to hide it.
- const email = '';      // your personal email
- const phone = '';      // your phone number
+ const email = 'jarrodsingh@xtra.co.nz';      // your personal email
+ const phone = '027 819 9056';      // your phone number
  const linkedin = '';   // full link to your LinkedIn profile
  const photo = '';      // a photo saved in this folder, for example 'photo.jpg'
 
