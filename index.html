@@ -9,17 +9,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="play.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the page</a>
 <header class="top over"><div class="in"><b>Jarrod Singh</b>
  <nav><a class="keep" href="how-i-help.html">How I help</a><a href="#jobs">Admin</a><a href="#make">Design and video</a><a href="#cost">Prices</a><a class="keep" href="no-rush.html">New to AI?</a><a href="#me">About</a><a class="btn" href="#contact">Contact</a></nav></div></header>
 
-<main>
+<main id="main">
 <section class="hero">
  <div class="pitch">
   <h1>Admin help for small businesses, at a fixed price</h1>
   <p>Pick the job you keep putting off. I'll set up AI to do the repeat work, show you how to use it, and have it running in a week for $500.</p>
-  <div class="who"><span class="face"><img src="jarrod.jpg" width="480" height="480" alt="Jarrod Singh"></span><span><b>Jarrod Singh</b><br><span class="soft">Account manager, New Zealand</span></span></div>
+  <div class="who"><span class="face lit"><img src="jarrod.jpg" width="480" height="480" alt="Jarrod Singh"></span><span><b>Jarrod Singh</b><br><span class="soft">Account manager, New Zealand</span></span></div>
   <div class="go"><a class="btn" href="#contact">Book a free 30-minute chat</a><a href="#cost">See what's included</a></div>
  </div>
 </section>
@@ -43,6 +45,7 @@
    <div><dt>Reminder</dt><dd>Call Sam on Friday</dd></div></dl></div>
   <small>Made-up example to show how it works.</small>
  </div>
+ <p class="vow">The machine does the first draft. You have the last word.</p>
  <p class="more"><a href="how-i-help.html">See exactly what I do for each job</a></p>
 </div></section>
 
@@ -60,15 +63,24 @@
  </div>
 </div></section>
 
+<section class="band dark" id="time"><div class="in">
+ <div><h2>How much of your year goes on admin?</h2>
+  <p class="intro">Slide it to match the time you spend on admin.</p>
+  <label for="hours">I spend about <b id="hours-now">4 hours a week</b></label>
+  <input id="hours" type="range" min="1" max="15" value="4">
+  <p class="soft">Each light is one working day. That's 48 weeks of work a year and 8-hour days. AI won't clear all of it, so we'd start with the job that takes the most.</p></div>
+ <div class="dial"><div id="days" aria-hidden="true"></div><p><b id="total">24</b> working days a year</p></div>
+</div></section>
+
 <section class="band" id="jobs"><div class="in">
  <h2>Pick one admin job to start with</h2>
  <div class="jobs pairs">
-  <div><h3>Meeting notes</h3><p>Talk for a minute after a visit. Get tidy notes, a to-do list and reminders.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A landscaper finishes a site visit and talks into their phone for a minute. They get back the measurements, what the customer asked for and a reminder to order the pavers.</p></div>
-  <div><h3>Inbox summary</h3><p>See what came in and what needs an answer, with replies drafted for you to check.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A property manager starts the day with a short list: two urgent repairs and one question about rent, each with a reply drafted. The newsletters can wait.</p></div>
-  <div><h3>Quotes and contracts</h3><p>Your own template, filled in from a few details and ready for you to approve.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A painter says "three bedrooms, two coats, $2,400". The quote comes back on their own template, ready to check and send from the van.</p><p class="more" style="margin-top:12px"><a href="quote-helper.html">Try a practice quote helper</a></p></div>
-  <div><h3>Invoice check</h3><p>Compare your invoices with what customers agreed to pay, and list what doesn't match.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A cleaner put a customer's price up in June, but the invoices still show the old price. The check points it out, so they can fix it.</p></div>
-  <div><h3>Customer check-ins</h3><p>I call your customers myself, then tell you what to fix and who wants more from you.</p><strong>Quoted after our chat</strong><p class="ex"><b>For example:</b> I call 15 regulars of a lawn-mowing business. The owner gets one page: who's happy, who's annoyed, and who wants their hedges done too.</p></div>
-  <div><h3>Staff training</h3><p>I show your team how to use AI for their own jobs, with a guide to keep.</p><strong>Quoted after our chat</strong><p class="ex"><b>For example:</b> Everyone in a small office brings one job they do each week. They leave knowing how to get a first draft of it from AI, and what to check.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><circle pathLength="1" cx="20" cy="32" r="4"/><path pathLength="1" d="M29 22a14 14 0 0 1 0 20M36 15a24 24 0 0 1 0 34M43 8a34 34 0 0 1 0 48"/></svg><h3>Meeting notes</h3><p>Talk for a minute after a visit. Get tidy notes, a to-do list and reminders.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A landscaper finishes a site visit and talks into their phone for a minute. They get back the measurements, what the customer asked for and a reminder to order the pavers.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><circle pathLength="1" cx="32" cy="32" r="25"/><path pathLength="1" d="M12 22l20 17 20-17M32 39v18"/></svg><h3>Inbox summary</h3><p>See what came in and what needs an answer, with replies drafted for you to check.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A property manager starts the day with a short list: two urgent repairs and one question about rent, each with a reply drafted. The newsletters can wait.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M20 6h24v40a12 12 0 0 1-24 0zM27 17h10M27 25h10"/><circle pathLength="1" cx="32" cy="45" r="5"/></svg><h3>Quotes and contracts</h3><p>Your own template, filled in from a few details and ready for you to approve.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A painter says "three bedrooms, two coats, $2,400". The quote comes back on their own template, ready to check and send from the van.</p><p class="more" style="margin-top:12px"><a href="quote-helper.html">Try a practice quote helper</a></p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 6v52M10 18h44M10 18l-6 18M10 18l6 18M54 18l-6 18M54 18l6 18"/><path pathLength="1" d="M4 36a6 6 0 0 0 12 0zM48 36a6 6 0 0 0 12 0z"/></svg><h3>Invoice check</h3><p>Compare your invoices with what customers agreed to pay, and list what doesn't match.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A cleaner put a customer's price up in June, but the invoices still show the old price. The check points it out, so they can fix it.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><circle pathLength="1" cx="24" cy="32" r="18"/><circle pathLength="1" cx="40" cy="32" r="18"/><circle pathLength="1" cx="32" cy="32" r="3"/></svg><h3>Customer check-ins</h3><p>I call your customers myself, then tell you what to fix and who wants more from you.</p><strong>Quoted after our chat</strong><p class="ex"><b>For example:</b> I call 15 regulars of a lawn-mowing business. The owner gets one page: who's happy, who's annoyed, and who wants their hedges done too.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><circle pathLength="1" cx="32" cy="22" r="8"/><path pathLength="1" d="M32 4v5M14 22h5M45 22h5M19 9l4 4M45 9l-4 4M10 58a22 22 0 0 1 44 0M22 58a10 10 0 0 1 20 0"/></svg><h3>Staff training</h3><p>I show your team how to use AI for their own jobs, with a guide to keep.</p><strong>Quoted after our chat</strong><p class="ex"><b>For example:</b> Everyone in a small office brings one job they do each week. They leave knowing how to get a first draft of it from AI, and what to check.</p></div>
  </div>
 </div></section>
 
@@ -76,17 +88,17 @@
  <h2>Documents, design and video</h2>
  <p class="intro">I can also make the things your customers see. Send me your rough notes, photos or phone clips, and I'll turn them into something finished.</p>
  <div class="jobs pairs">
-  <div><h3>Brochures and price lists</h3><p>A tidy PDF to print or email, made from your own words and photos.</p><p class="ex"><b>For example:</b> A builder sends me a list of services and ten job photos. They get a two-page PDF to leave with people after a visit.</p></div>
-  <div><h3>Forms people can fill in</h3><p>Order forms, checklists and sign-up sheets your customers can complete on screen.</p><p class="ex"><b>For example:</b> A dog groomer's paper sign-up sheet becomes a form that owners fill in on screen and email back before the first visit.</p></div>
-  <div><h3>Flyers and social posts</h3><p>Matching designs for a sale, an event or a new service.</p><p class="ex"><b>For example:</b> A café is starting Friday dinners. They get a flyer for the window, and matching pictures for Facebook and Instagram.</p></div>
-  <div><h3>Photo tidy-ups</h3><p>Photos of your work or products, cropped, brightened and cleaned up.</p><p class="ex"><b>For example:</b> A joiner took kitchen photos on a dark day. I straighten and brighten them, and crop out the tools on the floor.</p></div>
-  <div><h3>Logos and graphics</h3><p>Simple logos, icons and signs that stay sharp at any size.</p><p class="ex"><b>For example:</b> A plumber only has a blurry logo from an old business card. I redraw it so it's sharp on a van, a shirt or a website.</p></div>
-  <div><h3>Short videos</h3><p>Your phone clips cut into a short video with titles and captions.</p><p class="ex"><b>For example:</b> A tiler has six phone clips of a bathroom job. They get a 30-second video that shows it from start to finish, with captions.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 12L10 6v44l22 8 22-8V6zM32 12v46"/><path pathLength="1" d="M39 22l9-3M39 31l9-3"/></svg><h3>Brochures and price lists</h3><p>A tidy PDF to print or email, made from your own words and photos.</p><p class="ex"><b>For example:</b> A builder sends me a list of services and ten job photos. They get a two-page PDF to leave with people after a visit.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M10 14h44M10 32h26M10 50h18"/><circle pathLength="1" cx="48" cy="42" r="12"/><path pathLength="1" d="M42 42l4 5 8-9"/></svg><h3>Forms people can fill in</h3><p>Order forms, checklists and sign-up sheets your customers can complete on screen.</p><p class="ex"><b>For example:</b> A dog groomer's paper sign-up sheet becomes a form that owners fill in on screen and email back before the first visit.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 6l24 42H8z"/><circle pathLength="1" cx="32" cy="34" r="7"/><path pathLength="1" d="M4 58h56"/></svg><h3>Flyers and social posts</h3><p>Matching designs for a sale, an event or a new service.</p><p class="ex"><b>For example:</b> A café is starting Friday dinners. They get a flyer for the window, and matching pictures for Facebook and Instagram.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><circle pathLength="1" cx="32" cy="32" r="26"/><path pathLength="1" d="M32 6l13 22M58 32H33M45 55L32 32M19 55l12-22M6 32h25M19 9l12 22"/></svg><h3>Photo tidy-ups</h3><p>Photos of your work or products, cropped, brightened and cleaned up.</p><p class="ex"><b>For example:</b> A joiner took kitchen photos on a dark day. I straighten and brighten them, and crop out the tools on the floor.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><circle pathLength="1" cx="32" cy="32" r="26"/><path pathLength="1" d="M32 6v52M6 32h52"/><circle pathLength="1" cx="32" cy="32" r="13"/></svg><h3>Logos and graphics</h3><p>Simple logos, icons and signs that stay sharp at any size.</p><p class="ex"><b>For example:</b> A plumber only has a blurry logo from an old business card. I redraw it so it's sharp on a van, a shirt or a website.</p></div>
+  <div><svg class="sign" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M22 16l26 16-26 16z"/><path pathLength="1" d="M8 10a32 32 0 0 0 0 44M56 10a32 32 0 0 1 0 44"/></svg><h3>Short videos</h3><p>Your phone clips cut into a short video with titles and captions.</p><p class="ex"><b>For example:</b> A tiler has six phone clips of a bathroom job. They get a 30-second video that shows it from start to finish, with captions.</p></div>
  </div>
  <div class="sample">
   <div><h3>A sample: a flyer for a renovation business</h3><p>The front has one drawing and one promise. The back shows what happens each week, so people know what they're in for.</p><p>I made it for a pretend business called Halfwall Renovations, to show the kind of thing you'd get.</p><p><a href="renovation-flyer.pdf">Open the print version (PDF)</a></p></div>
-  <img src="renovation-flyer-front.png" width="1240" height="1754" loading="lazy" alt="Front of a flyer for the made-up Halfwall Renovations. A floor plan with one wall marked to come out, above the words: We'll take the wall out.">
-  <img src="renovation-flyer-back.png" width="1240" height="1754" loading="lazy" alt="Back of the flyer. Five weeks on site, with a chart showing what happens in each week.">
+  <a class="zoom" href="renovation-flyer-front.png" data-side="Front"><img src="renovation-flyer-front.png" width="1240" height="1754" loading="lazy" alt="Front of a flyer for the made-up Halfwall Renovations. A floor plan with one wall marked to come out, above the words: We'll take the wall out."></a>
+  <a class="zoom" href="renovation-flyer-back.png" data-side="Back"><img src="renovation-flyer-back.png" width="1240" height="1754" loading="lazy" alt="Back of the flyer. Five weeks on site, with a chart showing what happens in each week."></a>
  </div>
  <p class="extra"><b>What it costs:</b> each piece is different, so I'll give you a fixed price before I start.</p>
 </div></section>
@@ -144,7 +156,15 @@
 <section class="band contact" id="contact"><div class="in">
  <div><h2>Tell me the job you'd like gone</h2>
   <p>One line is enough. I'll reply to set up a time for your free chat.</p>
-  <a class="btn" href="mailto:jarrodsingh@xtra.co.nz?subject=Free%2030-minute%20chat">Email me</a></div>
+  <a class="btn plain-mail" href="mailto:jarrodsingh@xtra.co.nz?subject=Free%2030-minute%20chat">Email me</a>
+  <div class="builder" hidden>
+   <p id="pick-one">Pick one and the message writes itself.</p>
+   <div class="chips" role="group" aria-labelledby="pick-one"><button type="button" aria-pressed="false" data-say="My quotes go out late and I'd like help with that.">Quotes</button><button type="button" aria-pressed="false" data-say="I'd like help turning my visits into tidy notes and reminders.">Visit notes</button><button type="button" aria-pressed="false" data-say="My inbox takes over my day and I'd like help sorting it.">Inbox</button><button type="button" aria-pressed="false" data-say="I'd like to check my invoices match what customers agreed to.">Invoices</button><button type="button" aria-pressed="false" data-say="I'd like you to call my customers and find out how they're going.">Customer calls</button><button type="button" aria-pressed="false" data-say="I'd like my team to learn how to use AI for their jobs.">Staff training</button><button type="button" aria-pressed="false" data-say="I'd like something made, like a flyer or a short video.">Flyer or video</button><button type="button" aria-pressed="false" data-say="I'm not sure what I need yet, but I'd like to talk it through.">Not sure yet</button></div>
+   <label for="message">Your message</label>
+   <textarea id="message" rows="7"></textarea>
+   <div class="go"><a class="btn" id="send" href="#contact">Open it in my email</a><a class="btn" id="text" href="#contact">Text it instead</a><button type="button" id="copy-message">Copy it</button></div>
+   <p id="copied-note" role="status"></p>
+  </div></div>
  <dl>
   <div><dt>Email</dt><dd><a href="mailto:jarrodsingh@xtra.co.nz">jarrodsingh@xtra.co.nz</a></dd></div>
   <div><dt>Phone</dt><dd><a href="tel:+64278199056">027 819 9056</a></dd></div>
