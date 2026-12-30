@@ -3,97 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Practice quote helper, Jarrod Singh</title>
-<meta name="description" content="Try a practice quote helper for a made-up painting business.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=e6186c">
-<style>
-.try{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px clamp(28px,5vw,72px);align-items:start}
-.try label.cap{display:block;font-size:18px}
-textarea{width:100%;font:inherit;font-size:18px;padding:14px 16px;border:2px solid var(--blue);border-radius:0;resize:vertical;color:inherit;background:#fff}
-textarea:focus-visible,button:focus-visible,.paper [contenteditable]:focus-visible,.paper input:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.tip{margin:8px 0 16px;font-size:15px}#result .tip{margin-top:20px}
-button{font:inherit;cursor:pointer}.btn{border:0}
-.ask-job h2{font-size:20px;margin-top:32px}
-.picks{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-.picks button,.plain{background:#fff;color:var(--deep);border:1px solid var(--blue);border-radius:0;padding:10px 16px}
-.plain{padding:12px 20px}.picks button:hover,.plain:hover{background:var(--mist)}
-details{margin-top:28px}summary{cursor:pointer}details p{margin-top:8px;color:var(--soft)}
-.quote{border:1px solid var(--line);padding:clamp(20px,3vw,36px)}
-.qh{display:flex;justify-content:space-between;gap:20px;padding-bottom:16px;border-bottom:2px solid var(--ink)}.qh h2{font-size:26px}.qh p{color:var(--soft)}.qh>p{text-align:right}
-.quote h3{margin-top:20px}
-#lines>div,.tot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
-#lines span{flex:1}.tot{border-bottom:0;border-top:2px solid var(--ink);margin-top:10px;font-size:20px;font-weight:600}
-.quote input{width:5.2em;font:inherit;text-align:right;border:0;background:var(--mist);border-radius:4px;padding:4px 6px;color:inherit;appearance:textfield;-moz-appearance:textfield}
-.quote input::-webkit-inner-spin-button{appearance:none}
-.quote [contenteditable]{display:block;border-radius:4px;overflow-wrap:anywhere}.quote [contenteditable]:hover{background:var(--mist)}
-.quote .gap:empty::before{content:attr(data-blank);color:#a33a00}#notes.gap:empty::before{color:var(--soft)}
-.quote dl{margin-top:10px}#copied{margin-top:12px;min-height:1.6em}#result{scroll-margin-top:84px}
-@media(max-width:899px){.try{grid-template-columns:minmax(0,1fr)}}
-@media print{body>*:not(main),main>*:not(.band:has(.try)),.ask-job,#result>*:not(.paper){display:none!important}.try{display:block}.quote{box-shadow:none;border:0;padding:44px 0 0}.quote input{background:none;padding:0}.quote .gap::before{content:""!important}}
-</style>
+<title>Jarrod Singh, this page has moved</title>
+<link rel="canonical" href="https://jarrodaiwork.github.io/quote-helper.html">
+<script>location.replace("https://jarrodaiwork.github.io/quote-helper.html"+location.hash)</script>
+<meta http-equiv="refresh" content="1; url=https://jarrodaiwork.github.io/quote-helper.html">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#140805;color:#fff3e2;font:20px/1.5 "Segoe UI",sans-serif;text-align:center}a{color:#ffd9a8}</style>
 </head>
-<body>
-<a class="skip" href="#main">Skip to the page</a>
-<header class="top"><div class="in"><b><a href="index.html" style="text-decoration:none">Jarrod Singh</a></b>
- <nav><a class="keep" href="how-i-help.html">How I help</a><a href="index.html#jobs">Admin</a><a href="index.html#make">Design and video</a><a href="index.html#cost">Prices</a><a class="keep" href="no-rush.html">New to AI?</a><a href="index.html#me">About</a><a class="btn" href="#contact">Contact</a></nav></div></header>
-<main id="main">
-<section class="band lead dusk"><div class="in">
- <h1>Practice quote helper</h1>
- <p class="intro">Pretend you're a painter who has just finished a site visit. Say what the job is, and the quote gets filled in for you to check.</p>
-</div></section>
-<div class="band" style="padding-top:0"><div class="in try">
- <section class="ask-job">
-  <label class="cap" for="job">Tell it about the job</label>
-  <textarea id="job" rows="5">Quote for Sam Taylor at 14 Beach Road. Three bedrooms, two coats, $2,400. Start 18 January.</textarea>
-  <p class="soft tip">On a phone, tap the microphone on your keyboard and talk.</p>
-  <button class="btn" id="go" type="button">Fill in the quote</button>
-  <h2>Try one of these</h2>
-  <div class="picks"><button type="button" data-job="Quote for Sam Taylor at 14 Beach Road. Three bedrooms, two coats, $2,400. Start 18 January.">All the details</button><button type="button" data-job="Quote for Mrs Lee at 7 Hill Street. A lounge and a hallway, two coats. Start in March. She has a dog.">No price given</button><button type="button" data-job="Two bathrooms and a kitchen, $1,500">Details missing</button></div>
-  <h2>Check before you send</h2>
-  <ul id="check" aria-live="polite"></ul>
-  <details><summary>The made-up price list it uses</summary><p>For two coats, including GST: bedroom $800, lounge $1,100, kitchen $850, bathroom $550, hallway $600, office $750, ceiling $300, door $130. One coat is 25% less. Each extra coat adds 25%.</p></details>
- </section>
- <section id="result" aria-label="Your quote">
-  <div class="paper quote">
-   <div class="qh"><div><h2>Brushstroke Painting</h2><p>A made-up business</p></div><p><b>Quote</b><br><span id="date"></span></p></div>
-   <dl>
-    <div><dt>For</dt><dd><span id="to" contenteditable="true" role="textbox" aria-label="Customer name"></span></dd></div>
-    <div><dt>Address</dt><dd><span id="address" contenteditable="true" role="textbox" aria-label="Address"></span></dd></div>
-    <div><dt>Start</dt><dd><span id="start" contenteditable="true" role="textbox" aria-label="Start date"></span></dd></div>
-   </dl>
-   <h3>Painting</h3>
-   <div id="lines"></div>
-   <div class="tot"><b>Total, including GST</b><label style="white-space:nowrap">$<input id="total" type="number" min="0" aria-label="Total including GST"></label></div>
-   <p class="soft">GST in that total: <span id="gst"></span></p>
-   <dl><div><dt>Notes</dt><dd><span id="notes" contenteditable="true" role="textbox" aria-label="Notes"></span></dd></div>
-    <div><dt>Good until</dt><dd id="until"></dd></div></dl>
-  </div>
-  <p class="soft tip">Click anything on the quote to change it.</p>
-  <div class="go"><button class="btn" id="print" type="button">Save as PDF</button><button class="plain" id="copy" type="button">Copy as a message</button></div>
-  <p id="copied" role="status"></p>
- </section>
-</div></div>
-<section class="band fit"><div class="in"><h2>How yours would be different</h2>
- <p class="intro">This practice version isn't AI. It follows a few simple rules with made-up prices, and nothing you type leaves this page. Yours would use AI set up with your own template, prices and wording, so it could handle the way you really talk about a job.</p>
- <p class="more"><a href="how-i-help.html">See what I'd do to set it up</a></p></div></section>
-</main>
-<footer>
-<section class="band contact" id="contact"><div class="in">
- <div><h2>Tell me the job you'd like gone</h2>
-  <p>One line is enough. I'll reply to set up a time for your free chat.</p>
-  <a class="btn" href="mailto:jarrodsingh@xtra.co.nz?subject=Free%2030-minute%20chat">Email me</a></div>
- <dl>
-  <div><dt>Email</dt><dd><a href="mailto:jarrodsingh@xtra.co.nz">jarrodsingh@xtra.co.nz</a></dd></div>
-  <div><dt>Phone</dt><dd><a href="tel:+64278199056">027 819 9056</a></dd></div>
-  <div><dt>Based in</dt><dd>New Zealand</dd></div>
- </dl>
-</div></section>
-<div class="end"><div class="in"><span>© 2026 Jarrod Singh</span>
- <nav aria-label="Footer"><a href="index.html">Home</a><a href="how-i-help.html">How I help</a><a href="no-rush.html">New to AI?</a><a href="quote-helper.html">Practice quote helper</a><a href="index.html#cost">Prices</a></nav></div></div>
-</footer>
-<script src="quote-helper.js?v=e6186c"></script>
-</body>
+<body><p>This page has moved to<br><a href="https://jarrodaiwork.github.io/quote-helper.html">jarrodaiwork.github.io/quote-helper.html</a></p></body>
 </html>
