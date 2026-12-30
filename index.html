@@ -39,6 +39,7 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .pitch>p{margin-top:18px;font-size:18px;color:var(--soft);max-width:33em}
 .who{display:flex;align-items:center;gap:14px;margin-top:24px}
 .face{flex:none;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--mist);color:var(--blue);font:500 21px "Space Grotesk","Segoe UI",sans-serif;overflow:hidden}
+.who .face{width:84px;height:84px}
 .face img{width:100%;height:100%;object-fit:cover}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:26px}
 .eg{background:var(--blue);color:#fff;padding:clamp(28px,3.4vw,52px) max(5vw,16px,calc((100vw - 1180px)/2)) clamp(28px,3.4vw,52px) clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
@@ -269,7 +270,7 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
  const email = 'jarrodsingh@xtra.co.nz';      // your personal email
  const phone = '027 819 9056';      // your phone number
  const linkedin = '';   // full link to your LinkedIn profile
- const photo = '';      // a photo saved in this folder, for example 'photo.jpg'
+const photo = 'jarrod.jpg';      // a photo saved in this folder, for example 'photo.jpg'
 
  const link = (href, text) => Object.assign(document.createElement('a'), {href, textContent: text});
  const reach = document.getElementById('reach'), links = [];
