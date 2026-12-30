@@ -8,140 +8,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#0b0b10;--soft:#4a4f55;--blue:#1f5a8c;--deep:#123a5e;--mist:#eef4f9;--line:#d5dce3}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Inter,"Segoe UI",sans-serif;overflow-x:clip;color-scheme:light}
-h1,h2,h3{font-family:"Space Grotesk","Segoe UI",sans-serif;font-weight:500;margin:0;text-wrap:balance}
-h1{font-size:clamp(34px,4vw,52px);line-height:1.06;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.2vw,38px);line-height:1.1;letter-spacing:-.01em}
-h3{font-size:20px;line-height:1.25}
-p,ul,ol,dl,dd{margin:0}
-a{color:inherit}
-a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.in{max-width:1180px;margin:auto}
-.band{padding:clamp(40px,5vw,72px) max(5vw,16px)}
-.soft{color:var(--soft)}
-
-.top{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
-.top .in{display:flex;align-items:center;justify-content:space-between;gap:12px 24px}
-.top b{font-size:18px;white-space:nowrap}
-.top nav{display:flex;align-items:center;gap:26px}
-.top nav a{text-decoration:none;padding:9px 0}
-.top nav a:hover{text-decoration:underline}
-.btn,.top nav .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:8px}
-.top nav .btn{padding:9px 16px}
-.btn:hover{background:var(--deep)}
-
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.pitch{padding:clamp(32px,4vw,60px) clamp(24px,4vw,64px) clamp(32px,4vw,60px) max(5vw,16px,calc((100vw - 1180px)/2))}
-.pitch>p{margin-top:18px;font-size:18px;color:var(--soft);max-width:33em}
-.who{display:flex;align-items:center;gap:14px;margin-top:24px}
-.face{flex:none;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--mist);color:var(--blue);font:500 21px "Space Grotesk","Segoe UI",sans-serif;overflow:hidden}
-.who .face{width:84px;height:84px}
-.face img{width:100%;height:100%;object-fit:cover}
-.go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:26px}
-.eg{background:var(--blue);color:#fff;padding:clamp(28px,3.4vw,52px) max(5vw,16px,calc((100vw - 1180px)/2)) clamp(28px,3.4vw,52px) clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
-.cap{font-weight:600;margin-bottom:8px}
-.say{background:var(--deep);color:#fff;border-radius:20px 20px 20px 4px;padding:18px 22px;margin-bottom:22px}
-.paper{background:#fff;color:var(--ink);padding:18px 24px;border-radius:4px;box-shadow:8px 8px 0 var(--deep)}
-.paper h3{padding-bottom:11px;border-bottom:2px solid var(--ink)}
-.paper dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
-.paper dl div:last-child{border:0;padding-bottom:0}
-dt{font-weight:600}
-.eg small{margin-top:22px;font-size:14px}
-
-.jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(24px,4vw,56px);margin-top:30px}
-.jobs>div{border-top:2px solid var(--ink);padding-top:14px}
-.jobs p{margin-top:6px;color:var(--soft)}
-.jobs strong{display:block;margin-top:9px;font-weight:600}
-
-.cost{background:var(--mist)}
-.plans{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(28px,5vw,72px);margin-top:28px}
-.sum{font:500 clamp(38px,4.4vw,54px)/1.05 "Space Grotesk","Segoe UI",sans-serif}
-.sum span{font-size:20px}
-.plans h3{margin-top:8px}
-ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
-.extra{margin-top:28px;padding-top:18px;border-top:1px solid #c3d3e1}
-
-.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:30px}
-.steps li{margin:0}
-.steps b{display:block;color:var(--blue);margin-bottom:5px}
-.steps p{margin-top:6px;color:var(--soft)}
-
-.intro{margin-top:14px;font-size:18px;max-width:42em;color:var(--soft)}
-.three{grid-template-columns:repeat(3,minmax(0,1fr))}
-.fit{background:var(--mist)}
-.fit .plans{margin-top:36px;padding-top:26px;border-top:1px solid #c3d3e1;grid-template-columns:repeat(2,minmax(0,1fr))}.fit .plans h3{margin:0}
-
-.pairs{grid-template-columns:repeat(2,minmax(0,1fr))}
-.jobs .ex,.steps .ex{margin-top:10px;padding:11px 14px;background:var(--mist);border-radius:6px;color:var(--ink);font-size:16px}
-.made{text-align:center;padding:0 16px 28px;font-size:15px;color:var(--soft)}
-.sample{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,4fr);gap:clamp(24px,3vw,44px);align-items:center;margin-top:44px;padding:clamp(20px,3vw,40px);background:var(--mist)}
-.sample p{margin-top:10px}.sample img{display:block;width:100%;height:auto;box-shadow:0 6px 22px #0b0b1033}
-.make{border-top:1px solid var(--line)}
-.me{border-top:1px solid var(--line)}
-.me .in{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.me .face{width:150px;height:150px;font-size:50px}
-.me p{margin-top:13px}
-.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);margin-top:26px}
-.qa p{margin-top:6px;color:var(--soft)}
-.ask{border-top:1px solid var(--line)}
-
-.contact{background:var(--blue);color:#fff}
-.contact a:focus-visible{outline-color:#fff}
-.contact p{margin-top:12px}
-.reach{font-size:clamp(20px,2.2vw,26px);font-weight:600;overflow-wrap:anywhere}
-
-@media(max-width:960px){
- .top nav a:not(.btn){display:none}
- .jobs,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.fit .jobs,.three{grid-template-columns:repeat(3,minmax(0,1fr))}
- .me .in{grid-template-columns:auto minmax(0,1fr)}.me .in>:last-child{grid-column:1/-1}
-}
-@media(max-width:760px){
- .sample{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.sample>div{grid-column:1/-1}
- .hero,.plans,.qa,.fit .jobs,.fit .plans,.three{grid-template-columns:minmax(0,1fr)}
- .pitch,.eg{padding-inline:max(5vw,16px)}
-}
-@media(max-width:540px){
- .jobs,.pairs,.steps,.me .in{grid-template-columns:minmax(0,1fr)}
- .me .face{width:96px;height:96px;font-size:34px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-@page{size:A4;margin:0}
-@media print{
- *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
- body{font-size:13.5px;line-height:1.5}
- .top{position:static;border:0;padding:30px 48px 0}.top nav,.go{display:none}
- .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
- .pitch{padding:0 28px 40px 48px;display:flex;flex-direction:column;justify-content:center}.pitch>p{font-size:15px}
- .eg{padding:34px 48px 34px 28px;margin-top:-64px;padding-top:44px}
- h1{font-size:34px}h2{font-size:27px}h3{font-size:16.5px}
- .band{padding:40px 48px}
- .jobs{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 28px}
- .jobs.pairs{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px;margin-top:18px}.jobs .ex,.steps .ex{font-size:12.5px;padding:7px 10px;margin-top:6px}.jobs.pairs>div{padding-top:9px}.jobs.pairs strong{margin-top:5px}.made{font-size:12px;padding-bottom:14px}
- .intro{font-size:15px}.steps.three,.fit .jobs{grid-template-columns:repeat(3,minmax(0,1fr))}.fit .plans,.qa{grid-template-columns:repeat(2,minmax(0,1fr))}
- #who,.make,.cost+.band{break-before:page}.make{border:0}#who,#jobs,.ask,.cost,.steps,.me,.contact{break-inside:avoid}
- .cost~.band,.cost,.contact{padding-block:25px}#who,#jobs,.make{padding-block:28px}.fit .plans,.sample,.reach br{display:none}.reach a{margin-right:28px}.extra{margin-top:18px;padding-top:12px}
- .plans{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.sum{font-size:40px}
- .steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
- .me .in{grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:28px}.me .in>:last-child{grid-column:auto}
- .me .face{width:92px;height:92px;font-size:32px}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top"><div class="in"><b>Jarrod Singh</b>
- <nav><a href="#what">What I do</a><a href="#who">Who I help</a><a href="#jobs">Admin</a><a href="#make">Design and video</a><a href="#cost">Prices</a><a href="#me">About</a><a class="btn" href="#contact">Contact</a></nav></div></header>
+ <nav><a class="keep" href="how-i-help.html">How I help</a><a href="#who">Who I help</a><a href="#jobs">Admin</a><a href="#make">Design and video</a><a href="#cost">Prices</a><a href="#me">About</a><a class="btn" href="#contact">Contact</a></nav></div></header>
 
 <main>
 <section class="hero">
  <div class="pitch">
   <h1>Admin help for small businesses, at a fixed price</h1>
   <p>Pick the job you keep putting off. I'll set up AI to do the repeat work, show you how to use it, and have it running in a week for $500.</p>
-  <div class="who"><span class="face" aria-hidden="true">JS</span><span><b>Jarrod Singh</b><br><span class="soft">Account manager, New Zealand</span></span></div>
+  <div class="who"><span class="face"><img src="jarrod.jpg" width="480" height="480" alt="Jarrod Singh"></span><span><b>Jarrod Singh</b><br><span class="soft">Account manager, New Zealand</span></span></div>
   <div class="go"><a class="btn" href="#contact">Book a free 30-minute chat</a><a href="#cost">See what's included</a></div>
  </div>
  <div class="eg" role="group" aria-label="Example">
@@ -165,6 +43,7 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
   <li><b>The assistant</b><h3>Does the first draft</h3><p>It sorts out what matters and writes it up using your template and your wording.</p></li>
   <li><b>You again</b><h3>Check it and send it</h3><p>You read it, change anything that's off and send it. You always have the last say.</p></li>
  </ol>
+ <p class="more"><a href="how-i-help.html">See exactly what I do for each job</a></p>
 </div></section>
 
 <section class="band fit" id="who"><div class="in">
@@ -186,7 +65,7 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
  <div class="jobs pairs">
   <div><h3>Meeting notes</h3><p>Talk for a minute after a visit. Get tidy notes, a to-do list and reminders.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A landscaper finishes a site visit and talks into their phone for a minute. They get back the measurements, what the customer asked for and a reminder to order the pavers.</p></div>
   <div><h3>Inbox summary</h3><p>See what came in and what needs an answer, with replies drafted for you to check.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A property manager starts the day with a short list: two urgent repairs and one question about rent, each with a reply drafted. The newsletters can wait.</p></div>
-  <div><h3>Quotes and contracts</h3><p>Your own template, filled in from a few details and ready for you to approve.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A painter says "three bedrooms, two coats, $2,400". The quote comes back on their own template, ready to check and send from the van.</p></div>
+  <div><h3>Quotes and contracts</h3><p>Your own template, filled in from a few details and ready for you to approve.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A painter says "three bedrooms, two coats, $2,400". The quote comes back on their own template, ready to check and send from the van.</p><p class="more" style="margin-top:12px"><a href="quote-helper.html">Try a practice quote helper</a></p></div>
   <div><h3>Invoice check</h3><p>Compare your invoices with what customers agreed to pay, and list what doesn't match.</p><strong>$500 set-up</strong><p class="ex"><b>For example:</b> A cleaner put a customer's price up in June, but the invoices still show the old price. The check points it out, so they can fix it.</p></div>
   <div><h3>Customer check-ins</h3><p>I call your customers myself, then tell you what to fix and who wants more from you.</p><strong>Quoted after our chat</strong><p class="ex"><b>For example:</b> I call 15 regulars of a lawn-mowing business. The owner gets one page: who's happy, who's annoyed, and who wants their hedges done too.</p></div>
   <div><h3>Staff training</h3><p>I show your team how to use AI for their own jobs, with a guide to keep.</p><strong>Quoted after our chat</strong><p class="ex"><b>For example:</b> Everyone in a small office brings one job they do each week. They leave knowing how to get a first draft of it from AI, and what to check.</p></div>
@@ -235,11 +114,11 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
 </div></section>
 
 <section class="band me" id="me"><div class="in">
- <span class="face" aria-hidden="true">JS</span>
+ <span class="face"><img src="jarrod.jpg" width="480" height="480" alt="Jarrod Singh"></span>
  <div><h2>Who you'll deal with</h2>
   <p>I'm Jarrod. I look after customers for a living, and I use AI to keep on top of the notes, follow-ups and paperwork that come with it.</p>
   <p>I'm not a programmer, so I'll explain everything in the words you'd use yourself.</p>
-  <p id="linkedin" hidden></p></div>
+</div>
  <div><h2>No reviews yet</h2>
   <p>I'm new to offering this as a service. When customers leave reviews, I'll link to them here so you can read them for yourself.</p>
   <p>Until then, the free chat and the written plan let you judge me before you spend anything.</p></div>
@@ -257,38 +136,20 @@ ul{padding-left:1.15em;margin-top:12px}li+li{margin-top:6px}
 </main>
 
 <p class="made">All the examples on this page are made up to show how it works.</p>
-<footer class="band contact" id="contact"><div class="in">
- <h2>Tell me the job you'd like gone</h2>
- <p>One line is enough. We'll find a time for your free chat.</p>
- <p class="reach" id="reach">Contact details coming soon</p>
- <p>Jarrod Singh, New Zealand. Page last updated December 2026.</p>
-</div></footer>
+<footer>
+<section class="band contact" id="contact"><div class="in">
+ <div><h2>Tell me the job you'd like gone</h2>
+  <p>One line is enough. I'll reply to set up a time for your free chat.</p>
+  <a class="btn" href="mailto:jarrodsingh@xtra.co.nz?subject=Free%2030-minute%20chat">Email me</a></div>
+ <dl>
+  <div><dt>Email</dt><dd><a href="mailto:jarrodsingh@xtra.co.nz">jarrodsingh@xtra.co.nz</a></dd></div>
+  <div><dt>Phone</dt><dd><a href="tel:+64278199056">027 819 9056</a></dd></div>
+  <div><dt>Based in</dt><dd>New Zealand</dd></div>
+ </dl>
+</div></section>
+<div class="end"><div class="in"><span>© 2026 Jarrod Singh</span>
+ <nav aria-label="Footer"><a href="index.html">Home</a><a href="how-i-help.html">How I help</a><a href="quote-helper.html">Practice quote helper</a><a href="index.html#cost">Prices</a></nav></div></div>
+</footer>
 
-<script>
-{
- // FILL THESE IN between the quote marks. Leave one blank to hide it.
- const email = 'jarrodsingh@xtra.co.nz';      // your personal email
- const phone = '027 819 9056';      // your phone number
- const linkedin = '';   // full link to your LinkedIn profile
-const photo = 'jarrod.jpg';      // a photo saved in this folder, for example 'photo.jpg'
-
- const link = (href, text) => Object.assign(document.createElement('a'), {href, textContent: text});
- const reach = document.getElementById('reach'), links = [];
- if (email) links.push(link('mailto:' + email, email));
- if (phone) links.push(link('tel:' + phone.replace(/\s/g, ''), phone));
- if (links.length) {
-  reach.textContent = '';
-  links.forEach((a, i) => { if (i) reach.append(document.createElement('br')); reach.append(a); });
- }
- if (linkedin) {
-  const p = document.getElementById('linkedin');
-  p.append(link(linkedin, 'See my work history on LinkedIn')); p.hidden = false;
- }
- if (photo) document.querySelectorAll('.face').forEach(f => {
-  f.textContent = ''; f.removeAttribute('aria-hidden');
-  f.append(Object.assign(new Image(), {src: photo, alt: 'Jarrod Singh'}));
- });
-}
-</script>
 </body>
 </html>
