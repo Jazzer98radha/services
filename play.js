@@ -10,7 +10,7 @@ const hero=$('.hero');
 if(hero&&!calm.matches){
  const c=el('canvas',{className:'sand'});c.setAttribute('aria-hidden','true');hero.prepend(c);
  const g=c.getContext('2d');let w=0,h=0,wind=1.6,lift=0,px=null,py=null,sy=scrollY,seen=true,raf=0,grains=[];
- const size=()=>{const d=Math.min(devicePixelRatio||1,2);w=hero.clientWidth;h=hero.clientHeight;c.width=w*d;c.height=h*d;g.setTransform(d,0,0,d,0,0);
+ const size=()=>{const d=Math.min(devicePixelRatio||1,2);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;g.setTransform(d,0,0,d,0,0);
   grains=Array.from({length:Math.min(130,Math.round(w/9))},()=>({x:Math.random()*w,y:h*(.3+.65*Math.random()**.7),z:.35+Math.random(),a:.25+.6*Math.random(),k:Math.random()*6}))};
  const draw=t=>{raf=0;g.clearRect(0,0,w,h);const power=Math.min(1,Math.abs(wind)/1.2);
   for(const p of grains){p.x+=wind*p.z*2.2;p.y+=(Math.sin(t/700+p.k)*.35+lift*.5)*p.z;
@@ -23,7 +23,7 @@ if(hero&&!calm.matches){
  hero.addEventListener('pointerleave',()=>px=py=null);
  addEventListener('scroll',()=>{const d=scrollY-sy;sy=scrollY;push(Math.min(.5,Math.abs(d)*.006),-d*.01)},{passive:true});
  new IntersectionObserver(([e])=>{seen=e.isIntersecting;if(seen)go()}).observe(hero);
- new ResizeObserver(()=>{if(hero.clientWidth!==w||hero.clientHeight!==h){size();go()}}).observe(hero);
+ new ResizeObserver(()=>{if(c.clientWidth!==w||c.clientHeight!==h){size();go()}}).observe(c);
  calm.addEventListener('change',()=>{if(calm.matches)c.remove()});
 }
 

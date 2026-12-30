@@ -8,17 +8,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=075479">
+<link rel="stylesheet" href="style.css?v=9f4830">
 <style>
 .try{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px clamp(28px,5vw,72px);align-items:start}
 .try label.cap{display:block;font-size:18px}
-textarea{width:100%;font:inherit;font-size:18px;padding:14px 16px;border:2px solid var(--blue);border-radius:8px;resize:vertical;color:inherit;background:#fff}
+textarea{width:100%;font:inherit;font-size:18px;padding:14px 16px;border:2px solid var(--blue);border-radius:0;resize:vertical;color:inherit;background:#fff}
 textarea:focus-visible,button:focus-visible,.paper [contenteditable]:focus-visible,.paper input:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .tip{margin:8px 0 16px;font-size:15px}#result .tip{margin-top:20px}
 button{font:inherit;cursor:pointer}.btn{border:0}
 .ask-job h2{font-size:20px;margin-top:32px}
 .picks{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-.picks button,.plain{background:#fff;color:var(--deep);border:1px solid var(--blue);border-radius:8px;padding:10px 16px}
+.picks button,.plain{background:#fff;color:var(--deep);border:1px solid var(--blue);border-radius:0;padding:10px 16px}
 .plain{padding:12px 20px}.picks button:hover,.plain:hover{background:var(--mist)}
 details{margin-top:28px}summary{cursor:pointer}details p{margin-top:8px;color:var(--soft)}
 .quote{border:1px solid var(--line);padding:clamp(20px,3vw,36px)}
@@ -66,7 +66,7 @@ details{margin-top:28px}summary{cursor:pointer}details p{margin-top:8px;color:va
    </dl>
    <h3>Painting</h3>
    <div id="lines"></div>
-   <div class="tot"><b>Total, including GST</b><label>$<input id="total" type="number" min="0" aria-label="Total including GST"></label></div>
+   <div class="tot"><b>Total, including GST</b><label style="white-space:nowrap">$<input id="total" type="number" min="0" aria-label="Total including GST"></label></div>
    <p class="soft">GST in that total: <span id="gst"></span></p>
    <dl><div><dt>Notes</dt><dd><span id="notes" contenteditable="true" role="textbox" aria-label="Notes"></span></dd></div>
     <div><dt>Good until</dt><dd id="until"></dd></div></dl>
@@ -94,6 +94,6 @@ details{margin-top:28px}summary{cursor:pointer}details p{margin-top:8px;color:va
 <div class="end"><div class="in"><span>© 2026 Jarrod Singh</span>
  <nav aria-label="Footer"><a href="index.html">Home</a><a href="how-i-help.html">How I help</a><a href="no-rush.html">New to AI?</a><a href="quote-helper.html">Practice quote helper</a><a href="index.html#cost">Prices</a></nav></div></div>
 </footer>
-<script src="quote-helper.js?v=075479"></script>
+<script src="quote-helper.js?v=9f4830"></script>
 </body>
 </html>
